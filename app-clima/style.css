@@ -1,0 +1,101 @@
+/* Reset básico para zerar margens */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Fundo da tela com um degradê moderno */
+body {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #333;
+}
+
+/* Caixa principal do App (Efeito Vidro/Glassmorphism) */
+.container {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+    transition: all 0.3s ease;
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #1e3c72;
+}
+
+/* Campo de busca elegante */
+input {
+    width: 70%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 25px 0 0 25px;
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #2a5298;
+}
+
+/* Botão arredondado e com efeito de clique */
+button {
+    width: 28%;
+    padding: 12px;
+    border: none;
+    background-color: #2a5298;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 0 25px 25px 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #1e3c72;
+}
+
+/* Área do resultado estilizada */
+#resultado {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(0,0,0,0.1);
+}
+
+#resultado h3 {
+    font-size: 26px;
+    color: #222;
+}
+
+.temp-numero {
+    font-size: 54px;
+    font-weight: 800;
+    color: #1e3c72;
+    margin: 15px 0;
+}
+
+.clima-desc {
+    font-size: 18px;
+    text-transform: capitalize;
+    color: #555;
+    font-weight: 500;
+}
+
+.umidade-txt {
+    font-size: 14px;
+    color: #888;
+    margin-top: 15px;
+}
